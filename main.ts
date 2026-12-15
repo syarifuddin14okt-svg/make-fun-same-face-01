@@ -1,6 +1,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
+// The lock, light, and palette stay verbatim; only the three slots change.
 const entry = `CHARACTER LOCK — reuse verbatim every time:
 "[Mira Vale, 34, oval face, olive skin, dark-brown eyes, straight black bob with left side-part, small mole under right eye, faint scar through left brow], [wardrobe], [pose/action], [scene], soft window light from camera-left, 85mm portrait, shallow depth, muted teal-and-amber palette, photorealistic, 4:5 --keep face, hair, mole, scar identical; no age, ethnicity, hairstyle or face-shape change"
 Slots: change ONLY [wardrobe]/[pose]/[scene]. Never reword the lock or light line.
